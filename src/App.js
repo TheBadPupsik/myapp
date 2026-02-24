@@ -1,23 +1,25 @@
 import logo from './logo.svg';
 import './App.css';
+import MyHeader from './components/Myheader/Myheader';
+import { MyNavigation } from './components/Mynav/Mynav';
+import Mymain from './components/Mymain/Mymain';
+import Mylayout from './components/Mylayout/Mylayout';
+import Myfooter from './components/Myfooter/Myfooter';
+
+const navItems = [
+  { label: "Домой", href: "#" },
+  { label: "Компоненты", href: "#components" },
+  { label: "Контакты", href: "#contacts" }
+];
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <MyHeader></MyHeader>
+      <MyNavigation navItems={navItems}></MyNavigation>
+      <Mylayout></Mylayout>
+      <Myfooter></Myfooter>
+
     </div>
   );
 }

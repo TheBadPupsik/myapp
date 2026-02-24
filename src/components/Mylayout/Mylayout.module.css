@@ -1,0 +1,6 @@
+.Mylayout {
+        display: grid;
+        grid-template-columns: 1fr 260px;
+        gap: 20px;
+        padding: 20px;
+}

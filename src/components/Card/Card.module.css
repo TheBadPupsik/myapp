@@ -1,0 +1,18 @@
+.Card h3 {
+    margin: 0 0 6px;
+}
+
+
+.Card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px;
+    width: 200px;
+    height: 70px;
+    margin-top: 12px;
+}
+
+.muted {
+    color: #596072;
+}

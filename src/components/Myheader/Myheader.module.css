@@ -1,0 +1,21 @@
+.Myheader {}
+
+
+.muted {
+    color: #596072;
+}
+
+.badge {
+    background: #ebf1ff;
+    border: 1px solid #d5e3ff;
+    padding: 2px 8px;
+    border-radius: 999px;
+    color: var(--brand);
+    font-size: 12px;
+}
+
+header{
+    background: var(--brand);
+    color: #fff;
+    padding: 16px 20px;
+}
